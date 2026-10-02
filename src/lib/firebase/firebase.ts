@@ -11,7 +11,7 @@ import { getStorage } from "firebase/storage";
 import { writable, type Readable, derived } from "svelte/store";
 
 const firebaseConfig = {
-    apiKey: "AIzaSyBtALtuQseiJh63tpynQ_M9vRBYg8861GY",
+    apiKey: "API_KEY_HERE",
     authDomain: "rugbyclubpoi.firebaseapp.com",
     projectId: "rugbyclubpoi",
     storageBucket: "rugbyclubpoi.appspot.com",
