@@ -41,7 +41,7 @@
 	"type": "module",
 	"dependencies": {
 		"axios": "^1.18.0",
-		"bcrypt": "^7.5.19",
+		"bcrypt": "^6.0.0",
 		"cookie": "^0.6.0",
 		"firebase": "^12.17.1",
 		"firebase-admin": "^12.1.0",
@@ -50,5 +50,8 @@
 		"photoswipe": "^5.4.3",
 		"svelte-cloudinary": "^2.4.0",
 		"svelte-simple-modal": "^1.6.2"
+	},
+	"overrides": {
+  		"tar": "^8.0.0"
 	}
 }
