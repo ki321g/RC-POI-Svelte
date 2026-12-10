@@ -2,7 +2,7 @@
 	"name": "rc-poi-svelte",
 	"version": "0.0.1",
 	"engines": {
-		"node": "20.x"
+		"node": "26.x"
 	},
 	"private": true,
 	"scripts": {
